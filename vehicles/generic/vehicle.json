@@ -1,0 +1,10 @@
+{
+  "brand": "BRAND",
+  "model": "MODEL",
+  "year_range": "2026",
+  "platform": "PLATFORM_TYPE",
+  "powertrain": "ICE | Hybrid | EV | PHEV",
+  "segment": "SUV | Pickup | Sedan",
+  "adas_level": "advanced",
+  "notes": "Aurixcity profile - initialized"
+}

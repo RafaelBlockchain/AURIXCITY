@@ -1,0 +1,10 @@
+{
+  "brand": "Toyota",
+  "model": "RAV4",
+  "year_range": "2026",
+  "platform": "suv",
+  "powertrain": "Hybrid",
+  "segment": "SUV",
+  "adas_level": "advanced",
+  "notes": "Aurixcity profile - initialized"
+}

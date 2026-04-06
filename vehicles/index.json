@@ -1,0 +1,690 @@
+{
+  "catalog_version": "2026.1",
+  "project": "AURIXCITY",
+  "default_test_route": "normandia_la_calera",
+  "vehicles": [
+    {
+      "profile": "foton_tunland_v7",
+      "brand": "Foton",
+      "model": "Tunland V7",
+      "category": "pickup",
+      "electrification": "Hybrid",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "foton_tunland_v9",
+      "brand": "Foton",
+      "model": "Tunland V9",
+      "category": "pickup",
+      "electrification": "Hybrid",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "foton_tunland_g7",
+      "brand": "Foton",
+      "model": "Tunland G7",
+      "category": "pickup",
+      "electrification": "Diesel",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "foton_mars_7",
+      "brand": "Foton",
+      "model": "Mars 7",
+      "category": "pickup",
+      "electrification": "Hybrid",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "foton_mars_9",
+      "brand": "Foton",
+      "model": "Mars 9",
+      "category": "pickup",
+      "electrification": "Hybrid",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "byd_shark",
+      "brand": "BYD",
+      "model": "Shark",
+      "category": "pickup",
+      "electrification": "PHEV",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "ford_f150",
+      "brand": "Ford",
+      "model": "F-150",
+      "category": "pickup",
+      "electrification": "Hybrid",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "ford_ranger",
+      "brand": "Ford",
+      "model": "Ranger",
+      "category": "pickup",
+      "electrification": "Diesel / Gasoline",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "nissan_frontier",
+      "brand": "Nissan",
+      "model": "Frontier",
+      "category": "pickup",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "chevrolet_silverado_1500",
+      "brand": "Chevrolet",
+      "model": "Silverado 1500",
+      "category": "pickup",
+      "electrification": "Gasoline",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "chevrolet_colorado",
+      "brand": "Chevrolet",
+      "model": "Colorado",
+      "category": "pickup",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "volkswagen_amarok",
+      "brand": "Volkswagen",
+      "model": "Amarok",
+      "category": "pickup",
+      "electrification": "Diesel",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "mitsubishi_l200_triton",
+      "brand": "Mitsubishi",
+      "model": "L200 / Triton",
+      "category": "pickup",
+      "electrification": "Diesel",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "hyundai_santa_cruz",
+      "brand": "Hyundai",
+      "model": "Santa Cruz",
+      "category": "pickup",
+      "electrification": "Gasoline / Hybrid",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "ram_1500",
+      "brand": "RAM",
+      "model": "1500",
+      "category": "pickup",
+      "electrification": "Hybrid / Gasoline",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "gmc_canyon",
+      "brand": "GMC",
+      "model": "Canyon",
+      "category": "pickup",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "gmc_sierra",
+      "brand": "GMC",
+      "model": "Sierra",
+      "category": "pickup",
+      "electrification": "Gasoline / Hybrid",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+
+    {
+      "profile": "toyota_rav4",
+      "brand": "Toyota",
+      "model": "RAV4",
+      "category": "suv",
+      "electrification": "Hybrid",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "toyota_highlander",
+      "brand": "Toyota",
+      "model": "Highlander",
+      "category": "suv",
+      "electrification": "Hybrid",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "toyota_crown_signia",
+      "brand": "Toyota",
+      "model": "Crown Signia",
+      "category": "suv",
+      "electrification": "Hybrid",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "toyota_4runner",
+      "brand": "Toyota",
+      "model": "4Runner",
+      "category": "suv",
+      "electrification": "Hybrid / Gasoline",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+
+    {
+      "profile": "ford_escape",
+      "brand": "Ford",
+      "model": "Escape",
+      "category": "suv",
+      "electrification": "Hybrid / Gasoline",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "ford_explorer",
+      "brand": "Ford",
+      "model": "Explorer",
+      "category": "suv",
+      "electrification": "Hybrid / Gasoline",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "ford_expedition",
+      "brand": "Ford",
+      "model": "Expedition",
+      "category": "suv",
+      "electrification": "Gasoline",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "ford_everest",
+      "brand": "Ford",
+      "model": "Everest",
+      "category": "suv",
+      "electrification": "Diesel",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "ford_bronco",
+      "brand": "Ford",
+      "model": "Bronco",
+      "category": "suv",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+
+    {
+      "profile": "nissan_rogue",
+      "brand": "Nissan",
+      "model": "Rogue",
+      "category": "suv",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "nissan_pathfinder",
+      "brand": "Nissan",
+      "model": "Pathfinder",
+      "category": "suv",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "nissan_xtrail",
+      "brand": "Nissan",
+      "model": "X-Trail",
+      "category": "suv",
+      "electrification": "Hybrid / Gasoline",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "nissan_patrol_armada",
+      "brand": "Nissan",
+      "model": "Patrol / Armada",
+      "category": "suv",
+      "electrification": "Gasoline",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+
+    {
+      "profile": "byd_atto_3_yuan_plus",
+      "brand": "BYD",
+      "model": "Atto 3 / Yuan Plus",
+      "category": "suv",
+      "electrification": "EV",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "byd_seal_u_song_plus",
+      "brand": "BYD",
+      "model": "Seal U / Song Plus",
+      "category": "suv",
+      "electrification": "PHEV / EV",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "byd_sealion_7",
+      "brand": "BYD",
+      "model": "Sealion 7",
+      "category": "suv",
+      "electrification": "EV",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "byd_tang",
+      "brand": "BYD",
+      "model": "Tang",
+      "category": "suv",
+      "electrification": "EV / PHEV",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+
+    {
+      "profile": "volkswagen_atlas",
+      "brand": "Volkswagen",
+      "model": "Atlas",
+      "category": "suv",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "volkswagen_atlas_cross_sport",
+      "brand": "Volkswagen",
+      "model": "Atlas Cross Sport",
+      "category": "suv",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "volkswagen_id4",
+      "brand": "Volkswagen",
+      "model": "ID.4",
+      "category": "suv",
+      "electrification": "EV",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "volkswagen_tiguan",
+      "brand": "Volkswagen",
+      "model": "Tiguan",
+      "category": "suv",
+      "electrification": "Gasoline / Hybrid",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "volkswagen_teramont",
+      "brand": "Volkswagen",
+      "model": "Teramont",
+      "category": "suv",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+
+    {
+      "profile": "mitsubishi_outlander",
+      "brand": "Mitsubishi",
+      "model": "Outlander",
+      "category": "suv",
+      "electrification": "Gasoline / Hybrid",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "mitsubishi_outlander_phev",
+      "brand": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "category": "suv",
+      "electrification": "PHEV",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "mitsubishi_montero_sport_pajero_sport",
+      "brand": "Mitsubishi",
+      "model": "Montero Sport / Pajero Sport",
+      "category": "suv",
+      "electrification": "Diesel",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "mitsubishi_eclipse_cross",
+      "brand": "Mitsubishi",
+      "model": "Eclipse Cross",
+      "category": "suv",
+      "electrification": "Gasoline / Hybrid",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "mitsubishi_xforce",
+      "brand": "Mitsubishi",
+      "model": "Xforce",
+      "category": "suv",
+      "electrification": "Gasoline / Hybrid",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+
+    {
+      "profile": "kia_sorento",
+      "brand": "Kia",
+      "model": "Sorento",
+      "category": "suv",
+      "electrification": "Hybrid / PHEV",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "kia_sportage",
+      "brand": "Kia",
+      "model": "Sportage",
+      "category": "suv",
+      "electrification": "Hybrid / PHEV",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "kia_telluride",
+      "brand": "Kia",
+      "model": "Telluride",
+      "category": "suv",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+
+    {
+      "profile": "hyundai_tucson",
+      "brand": "Hyundai",
+      "model": "Tucson",
+      "category": "suv",
+      "electrification": "Hybrid / PHEV",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "hyundai_santa_fe",
+      "brand": "Hyundai",
+      "model": "Santa Fe",
+      "category": "suv",
+      "electrification": "Hybrid / PHEV",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "hyundai_palisade",
+      "brand": "Hyundai",
+      "model": "Palisade",
+      "category": "suv",
+      "electrification": "Gasoline / Hybrid",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+
+    {
+      "profile": "mazda_cx5",
+      "brand": "Mazda",
+      "model": "CX-5",
+      "category": "suv",
+      "electrification": "Gasoline / Hybrid",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "mazda_cx50",
+      "brand": "Mazda",
+      "model": "CX-50",
+      "category": "suv",
+      "electrification": "Gasoline / Hybrid",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "mazda_cx90",
+      "brand": "Mazda",
+      "model": "CX-90",
+      "category": "suv",
+      "electrification": "Hybrid / PHEV",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+
+    {
+      "profile": "honda_crv",
+      "brand": "Honda",
+      "model": "CR-V",
+      "category": "suv",
+      "electrification": "Hybrid",
+      "difficulty": "Media",
+      "priority": "easy",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "honda_pilot",
+      "brand": "Honda",
+      "model": "Pilot",
+      "category": "suv",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "honda_passport",
+      "brand": "Honda",
+      "model": "Passport",
+      "category": "suv",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "normandia_la_calera"
+    },
+
+    {
+      "profile": "jeep_grand_cherokee",
+      "brand": "Jeep",
+      "model": "Grand Cherokee",
+      "category": "suv",
+      "electrification": "Hybrid / Gasoline",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+    {
+      "profile": "jeep_wagoneer",
+      "brand": "Jeep",
+      "model": "Wagoneer",
+      "category": "suv",
+      "electrification": "Gasoline",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+
+    {
+      "profile": "gmc_yukon",
+      "brand": "GMC",
+      "model": "Yukon",
+      "category": "suv",
+      "electrification": "Gasoline",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "normandia_la_calera"
+    },
+
+    {
+      "profile": "byd_dolphin",
+      "brand": "BYD",
+      "model": "Dolphin",
+      "category": "sedan_hatch",
+      "electrification": "EV",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "urban_bogota"
+    },
+    {
+      "profile": "byd_seal",
+      "brand": "BYD",
+      "model": "Seal",
+      "category": "sedan_hatch",
+      "electrification": "EV",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "urban_bogota"
+    },
+    {
+      "profile": "byd_han",
+      "brand": "BYD",
+      "model": "Han",
+      "category": "sedan_hatch",
+      "electrification": "EV / PHEV",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "urban_bogota"
+    },
+    {
+      "profile": "toyota_sienna",
+      "brand": "Toyota",
+      "model": "Sienna",
+      "category": "sedan_hatch",
+      "electrification": "Hybrid",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "urban_bogota"
+    },
+    {
+      "profile": "toyota_bz",
+      "brand": "Toyota",
+      "model": "bZ",
+      "category": "sedan_hatch",
+      "electrification": "EV",
+      "difficulty": "Alta",
+      "priority": "hard",
+      "recommended_route": "urban_bogota"
+    },
+    {
+      "profile": "nissan_altima",
+      "brand": "Nissan",
+      "model": "Altima",
+      "category": "sedan_hatch",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "urban_bogota"
+    },
+    {
+      "profile": "volkswagen_jetta",
+      "brand": "Volkswagen",
+      "model": "Jetta",
+      "category": "sedan_hatch",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "urban_bogota"
+    },
+    {
+      "profile": "volkswagen_jetta_gli",
+      "brand": "Volkswagen",
+      "model": "Jetta GLI",
+      "category": "sedan_hatch",
+      "electrification": "Gasoline",
+      "difficulty": "Media",
+      "priority": "medium",
+      "recommended_route": "urban_bogota"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "brand": "BYD",
+  "model": "Seal",
+  "year_range": "2026",
+  "platform": "sedan_ev",
+  "powertrain": "EV",
+  "segment": "Sedan",
+  "adas_level": "advanced",
+  "notes": "Aurixcity profile - initialized"
+}

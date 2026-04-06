@@ -1,0 +1,10 @@
+{
+  "brand": "Nissan",
+  "model": "Frontier",
+  "year_range": "2026",
+  "platform": "pickup_midsize",
+  "powertrain": "Gasoline",
+  "segment": "Pickup",
+  "adas_level": "advanced",
+  "notes": "Aurixcity profile - initialized"
+}

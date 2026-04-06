@@ -1,0 +1,10 @@
+{
+  "brand": "Ford",
+  "model": "Ranger",
+  "year_range": "2026",
+  "platform": "pickup_midsize",
+  "powertrain": "Diesel",
+  "segment": "Pickup",
+  "adas_level": "advanced",
+  "notes": "Aurixcity profile - initialized"
+}

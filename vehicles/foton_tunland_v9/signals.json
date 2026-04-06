@@ -1,0 +1,73 @@
+{
+  "0x1a0": {
+    "signals": {
+      "vehicle_speed_kmh": {
+        "status": "candidate",
+        "start_byte": 0,
+        "length_bytes": 2,
+        "endianness": "little",
+        "signed": false,
+        "scale": 0.01,
+        "offset": 0
+      }
+    }
+  },
+  "0xc5": {
+    "signals": {
+      "engine_rpm": {
+        "status": "candidate",
+        "start_byte": 2,
+        "length_bytes": 2,
+        "endianness": "little",
+        "signed": false,
+        "scale": 0.25,
+        "offset": 0
+      }
+    }
+  },
+  "0x221": {
+    "signals": {
+      "steering_angle_deg": {
+        "status": "candidate",
+        "start_byte": 0,
+        "length_bytes": 2,
+        "endianness": "little",
+        "signed": false,
+        "scale": 1.0,
+        "offset": -1000
+      }
+    }
+  },
+  "0x310": {
+    "signals": {
+      "brake_pressed": {
+        "status": "candidate",
+        "start_byte": 0,
+        "length_bytes": 1,
+        "endianness": "little",
+        "signed": false,
+        "scale": 1,
+        "offset": 0,
+        "as_bool": true
+      },
+      "throttle_pct": {
+        "status": "candidate",
+        "start_byte": 1,
+        "length_bytes": 1,
+        "endianness": "little",
+        "signed": false,
+        "scale": 1,
+        "offset": 0
+      },
+      "gear": {
+        "status": "candidate",
+        "start_byte": 2,
+        "length_bytes": 1,
+        "endianness": "little",
+        "signed": false,
+        "scale": 1,
+        "offset": 0
+      }
+    }
+  }
+}

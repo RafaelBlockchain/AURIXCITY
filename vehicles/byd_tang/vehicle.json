@@ -1,0 +1,10 @@
+{
+  "brand": "BYD",
+  "model": "Tang",
+  "year_range": "2026",
+  "platform": "suv_ev",
+  "powertrain": "EV",
+  "segment": "SUV",
+  "adas_level": "advanced",
+  "notes": "Aurixcity profile - initialized"
+}

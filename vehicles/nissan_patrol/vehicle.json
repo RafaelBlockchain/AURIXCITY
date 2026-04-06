@@ -1,0 +1,10 @@
+{
+  "brand": "Nissan",
+  "model": "Patrol",
+  "year_range": "2026",
+  "platform": "suv_fullsize",
+  "powertrain": "Gasoline",
+  "segment": "SUV",
+  "adas_level": "advanced",
+  "notes": "Aurixcity profile - initialized"
+}

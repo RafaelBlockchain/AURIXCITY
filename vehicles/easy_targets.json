@@ -1,0 +1,27 @@
+{
+  "project": "AURIXCITY",
+  "description": "Vehículos recomendados para primeras integraciones y pruebas reales",
+  "targets": [
+    "foton_tunland_v7",
+    "foton_tunland_v9",
+    "foton_tunland_g7",
+    "foton_mars_7",
+    "foton_mars_9",
+    "ford_ranger",
+    "nissan_frontier",
+    "chevrolet_colorado",
+    "volkswagen_amarok",
+    "mitsubishi_l200_triton",
+    "toyota_rav4",
+    "ford_everest",
+    "toyota_4runner",
+    "volkswagen_atlas",
+    "volkswagen_tiguan",
+    "hyundai_tucson",
+    "kia_sportage",
+    "mazda_cx5",
+    "honda_crv",
+    "nissan_rogue",
+    "nissan_xtrail"
+  ]
+}

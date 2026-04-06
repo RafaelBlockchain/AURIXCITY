@@ -1,0 +1,10 @@
+{
+  "brand": "Toyota",
+  "model": "4Runner",
+  "year_range": "2026",
+  "platform": "suv_offroad",
+  "powertrain": "Hybrid",
+  "segment": "SUV",
+  "adas_level": "advanced",
+  "notes": "Aurixcity profile - initialized"
+}

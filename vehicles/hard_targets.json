@@ -1,0 +1,28 @@
+{
+  "project": "AURIXCITY",
+  "description": "Vehículos con integración potencialmente más compleja",
+  "targets": [
+    "byd_dolphin",
+    "byd_atto_3_yuan_plus",
+    "byd_seal",
+    "byd_seal_u_song_plus",
+    "byd_sealion_7",
+    "byd_tang",
+    "byd_han",
+    "byd_shark",
+    "toyota_bz",
+    "volkswagen_id4",
+    "ford_f150",
+    "chevrolet_silverado_1500",
+    "chevrolet_tahoe",
+    "chevrolet_suburban",
+    "gmc_sierra",
+    "gmc_yukon",
+    "ford_explorer",
+    "ford_expedition",
+    "nissan_patrol_armada",
+    "jeep_grand_cherokee",
+    "jeep_wagoneer",
+    "mitsubishi_outlander_phev"
+  ]
+}

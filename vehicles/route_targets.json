@@ -1,0 +1,71 @@
+{
+  "project": "AURIXCITY",
+  "routes": {
+    "day0_static": {
+      "type": "static",
+      "name": "Día 0 estático",
+      "origin": "Vehículo en parqueo",
+      "destination": "Vehículo en parqueo",
+      "purpose": "Captura OFF / ON / ENGINE / pruebas de freno y volante",
+      "recommended_for": "all"
+    },
+    "parking_probe": {
+      "type": "static_dynamic",
+      "name": "Parking Probe",
+      "origin": "Parqueadero controlado",
+      "destination": "Parqueadero controlado",
+      "purpose": "Pruebas de señales básicas a baja velocidad",
+      "recommended_for": "all"
+    },
+    "urban_bogota": {
+      "type": "urban",
+      "name": "Ruta urbana Bogotá",
+      "origin": "Normandía, Bogotá",
+      "destination": "Normandía, Bogotá",
+      "purpose": "Validación de stop-and-go, giros, frenadas y tráfico urbano",
+      "recommended_for": [
+        "sedan_hatch",
+        "ev",
+        "compact_suv"
+      ]
+    },
+    "normandia_la_calera": {
+      "type": "mixed",
+      "name": "Normandía ↔ Peaje La Calera",
+      "origin": "Farmatodo Normandía, Bogotá",
+      "destination": "Peaje La Calera, Cundinamarca",
+      "purpose": "Ruta principal de pruebas repetibles AURIXCITY",
+      "segments": [
+        "salida urbana",
+        "flujo mixto",
+        "subida",
+        "curvas",
+        "tramo sostenido",
+        "peaje",
+        "retorno equivalente"
+      ],
+      "recommended_for": [
+        "pickup",
+        "suv",
+        "hybrid",
+        "phev",
+        "diesel"
+      ]
+    },
+    "weekly_repeat_route": {
+      "type": "repeatable",
+      "name": "Ruta semanal repetible",
+      "origin": "Farmatodo Normandía, Bogotá",
+      "destination": "Peaje La Calera, Cundinamarca",
+      "purpose": "Captura de dataset repetible por una semana",
+      "days": [
+        "day_1",
+        "day_2",
+        "day_3",
+        "day_4",
+        "day_5"
+      ],
+      "recommended_for": "all"
+    }
+  }
+}
